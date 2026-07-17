@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+venv/
+data/users.db
+data/users_export.csv
